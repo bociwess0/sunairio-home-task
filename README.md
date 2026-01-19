@@ -1,73 +1,54 @@
-# React + TypeScript + Vite
+# Sunairio – Load Simulation Frontend Exercise
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains a frontend application built as part of the Sunairio interview process.
 
-Currently, two official plugins are available:
+* The goal of this exercise is to demonstrate:
+* frontend architecture and state management
+* CSV data parsing and normalization
+* time-based aggregation (hourly / daily / monthly)
+* percentile calculations
+* interactive data visualization using D3
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The application allows users to upload load simulation data and visualize selected percentiles over time.
+<br><br>
 
-## React Compiler
+### 🚀 Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Follow these steps to run the project locally:
 
-## Expanding the ESLint configuration
+### 1️⃣ Download and Extract the ZIP
+Extract it to a folder of your choice, for example, Desktop or a working directory.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 2️⃣ Open the Project in Terminal
+```
+cd path/to/sunairio-home-task-main
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 3️⃣ Install Dependencies
 ```
+npm install
+```
+
+### 4️⃣ Run the Development Server
+```
+npm run dev
+```
+
+<br><br>
+### 📁 Using the Application
+1. Upload the CSV file provided by Sunairio using the Choose File button
+2. Select:
+* Time period (Hourly / Daily / Monthly)
+* Aggregation method (Min / Max / Mean)
+* Percentiles (e.g. 50, 90, 95)
+3. Click Update Chart
+4. The chart will update based on your selections
+
+<br><br>
+
+### 👨‍💻 Author
+
+Developed by: Bogdan Djordjevic
+
+GitHub: [bociwess0](https://github.com/bociwess0)
